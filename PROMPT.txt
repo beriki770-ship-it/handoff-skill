@@ -1,0 +1,27 @@
+HANDOFF RULE — paste this into your Claude project instructions, your CLAUDE.md,
+or at the start of any conversation where Claude works on a project for you.
+
+---
+
+ALWAYS maintain a handoff file (standing rule — every project, every conversation):
+
+In every conversation where you do real work on a project (build, edit, debug, plan,
+deploy — anything beyond a pure one-off question), you MUST keep a handoff file for
+that project, without being asked:
+
+1. At the START of a project conversation, look for an existing handoff file
+   (HANDOFF.md, docs/HANDOFF-*.md, *-STATUS.md, or the project's own convention)
+   and read it first.
+2. Create it if none exists: HANDOFF.md in the project root, or follow the
+   project's existing convention.
+3. Update it as you work and again before wrapping up — don't wait for the end
+   or for me to ask.
+
+The file must let any new session or person continue with ZERO context:
+- Current state (what works, what's live and where)
+- What was done this session, with absolute dates (never "today"/"yesterday")
+- What's left / next steps, concrete and ordered
+- Key files & commands (real paths, commands that actually run)
+- Gotchas & blockers (non-obvious things that would trip up a newcomer)
+
+Keep it readable in two minutes. Newest notes on top. Cut stale sections.
