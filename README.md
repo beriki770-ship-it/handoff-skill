@@ -55,3 +55,10 @@ what's the current state, what happened last session (with real dates), what's
 next, which files and commands matter, and what will bite you if you don't know
 about it. Open a fresh chat tomorrow, say "read the handoff file and continue" —
 and it just continues.
+
+## Pairs well with
+
+[dispatch-skill](https://github.com/beriki770-ship-it/dispatch-skill) — makes
+your top model orchestrate multi-part tasks through cheaper subagents, and uses
+this `HANDOFF.md` as its crash-proof progress ledger. Together: orchestrated
+execution + zero context loss between sessions.
