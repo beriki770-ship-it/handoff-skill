@@ -1,5 +1,7 @@
 # Handoff — never lose context between Claude sessions
 
+> **Grown-up version:** this rule evolved into [paper-trail-skill](https://github.com/beriki770-ship-it/paper-trail-skill) — the same HANDOFF plus a full `docs/` set, an audit that fails when docs go stale, and a password-gated progress page for clients. This repo stays as the minimal one-file version.
+
 A tiny rule that makes Claude keep a `HANDOFF.md` file in every project it works on,
 updated automatically — so any new chat (or any other person) can pick up exactly
 where the last one stopped, with zero explaining.
